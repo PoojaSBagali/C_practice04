@@ -1,0 +1,4 @@
+1	Monica	90
+2	Vignesh	70
+3	Krishnan 99
+4	MANI	67

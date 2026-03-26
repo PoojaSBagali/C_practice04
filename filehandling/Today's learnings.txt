@@ -1,0 +1,7 @@
+Today's learnings:
+>> I gone through the Deep Packet Inspection overview.
+>> I also gone through understanding of python script for monitoring.
+
+Today's learnings:
+>> I have understood the sql database how its taken from scrpit
+>> I have understood the wifi technology 

@@ -1,0 +1,29 @@
+Enumerated Data Type
+
+Question 1 : What is the meaning of the following statement?
+   		enum days { sun, mon, tue };
+
+>> It defines an enumerated data type called days.
+   The identifiers inside the braces become integer constants automatically:
+
+	Name	Value
+	sun	0
+	mon	1
+	tue	2
+   So sun, mon, and tue are symbolic names for the integers 0, 1, and 2.
+			
+Question 2 : Can the enum data input by the user?
+
+>> Yes, enum values can be given by the user, but the user cannot type the name of the enum directly (like sun, mon, or tue).
+   Instead, the user must enter the number (integer value) associated with those enum names.
+   enum days d;
+   scanf("%d", &d);
+   The user should enter:
+   0 to select sun
+   1 to select mon
+   2 to select tue
+   Because scanf() reads numbers, not words that represent enum names.
+   Enums are stored in the computer as integers, so input must also be integers, not text.
+   After the user enters the number, it is stored in the enum variable d.
+
+

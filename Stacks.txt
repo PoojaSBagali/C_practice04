@@ -1,0 +1,69 @@
+STACKS
+
+Question 1 : Which of the following mechanism is followed by stack:
+	a) LILO 
+	b) FIFO
+	c) LIFO 
+	d) None of the above
+
+>> c. LIFO
+
+Question 2 : Automatic variables are stored in
+	a) Stack 
+	b) Queues
+	c) static 
+	d) heap memory
+
+>> a. stack
+
+Question 3: Stack using a linked list is better than a stack using array implementation because memory size is fixed 
+		True/False
+>> True - Linked list stack grows dynamically; array stack has fixed size.
+
+Question 4 : To remove an item from the stack, we use
+	a) push 
+	b) pop
+	c) top 
+	d) top
+
+>> b. pop
+
+Question 5 : To insert an item from the stack, we use
+	a) push 
+	b) pop
+	c) top 
+	d) top
+
+>> a. push
+
+Question 6 : An empty stack is denoted by
+	a) top=0 
+	b) top=1
+	c) top=-1 
+	d) top=max+1
+
+>> c. top=-1
+
+Question 7 : A stack linear data structure 	
+		True/False
+
+>> True
+
+Question 8 : A stack is static data structure 
+		True/False
+
+>> False
+
+Question 9 : pop() operation
+	a) displays the value popped on the screen
+	b) value is removed from top of stack and stored in a variable.
+	c) value is popped but lost.
+	d) none of the above.
+
+>> b. value is removed from top of stack and stored in a variable.
+
+
+Question 10 : top of stack pointer is incremented before push operation 
+		True/False
+
+>> True
