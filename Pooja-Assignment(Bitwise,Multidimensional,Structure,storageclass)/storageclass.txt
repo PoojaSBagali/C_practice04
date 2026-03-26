@@ -1,0 +1,126 @@
+Question 1 : What is problem in following code? Also find the solution.
+void main(){
+    int a=5;
+	static int i=a+5;
+	printf(“%d”,i);
+}
+
+>> A static variable inside a function cannot be initialized using a local variable (a) because its value must be known at compile time.
+
+Question 2 : Tell any five properties of auto variables?
+
+>> 1. Default storage class of local variables.
+
+   2. Stored in stack.
+
+   3. Lifetime is only during function execution.
+
+   4. Automatically created and destroyed.
+
+   5. Garbage/random initial value (not initialized automatically).
+
+
+Question 3 : What is problem in following code?
+	#include<stdio.h>
+	int main(){
+		register a,b,sum;
+		scanf(“%d%d”,&a,&b);
+		sum=a+b;
+		printf(“%d”,sum);
+	}
+
+>> A register variable cannot have its address taken.
+   scanf() requires addresses (&a, &b) to store input.
+   Because register suggests storing variables in CPU registers, they do not have a memory address accessible to the program.
+	
+	
+Question 4 : Can we declare same variables two times globally?
+
+>> redefinition error because the compiler sees two actual definitions of the same variable
+
+   cannot define the same global variable twice in the same file — it causes a redefinition error.
+
+   But you can declare it multiple times using extern, because declarations do not allocate memory.
+
+
+Question 5 : Tell something about extern variables.
+
+>> extern is used to declare a global variable defined in another file.
+
+   It does not allocate memory; only refers to an existing variable.
+
+   Lifetime is through entire program execution.
+
+   Used for sharing global variables across files.
+
+
+Question 6 : What is difference between auto and static storage class?
+
+| Feature        | auto                 | static                     |
+| -------------- | -------------------- | -------------------------- |
+| Storage        | Stack                | Data segment               |
+| Lifetime       | Only during function | Entire program             |
+| Default value  | Garbage              | Zero                       |
+| Scope          | Local                | Local (but lifetime long)  |
+| Initialization | Runtime              | Compile-time constant only |
+
+
+
+Question 7 : What is data and code area of data segment?
+
+The code area, also called the text segment, is the part of a program’s memory where all the compiled machine instructions are stored. This segment contains the actual executable code and is usually kept as read-only so that the instructions cannot be modified while the program runs.
+
+The data area is the memory region used to store global and static variables. It is divided into two sections: the initialized data segment, where global or static variables with assigned initial values are kept, and the BSS segment, which stores global or static variables that are declared but not initialized. Additionally, constant data such as string literals also reside in a read-only portion often considered part of the data segment. Together, the data area handles all variables whose lifetime lasts for the entire execution of the program.
+
+Question 8 : What is problem in the following code? Also find the solution.
+
+	#include<stdio.h>
+	int main(){
+		extern int i;
+		printf(“%d”,i);
+	}
+	int i=6;
+	
+>> The definition int i = 6; comes after the usage.
+   Extern expects the variable to be already defined.
+	
+Question 9: Why we use register variable in c?
+
+>> To request the compiler to store the variable in CPU register
+
+   This gives faster access than memory
+
+   Useful for frequently used variables (loops, counters)
+
+Question 10 : Which of the following statement are correct?
+
+(i) The value stored in the CPU register can always be accessed faster than that stored in memory.
+(ii) A register storage class variable will always be stored in a CPU register.
+
+a) Only I is correct
+b) Only II is correct
+c) Both I & II are correct
+d) Both I & II are incorrect
+
+>> a
+
+Question 11 : Which of the following statement are correct?
+
+(iii) The maximum value a variable can hold depends upon its storage class.
+(iv) By default all variables enjoy a static storage class.
+
+a) Only I is correct
+b) Only II is correct
+c) Both I & II are correct
+d) Both I & II are incorrect
+
+>> d
+
+Question 12 : Which is not a storage class?
+
+a) Auto
+b) Struct
+c) Typedef
+d) Static
+
+>>b and c
